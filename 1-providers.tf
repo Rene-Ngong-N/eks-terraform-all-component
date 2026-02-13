@@ -1,7 +1,7 @@
 provider "aws" {
   region = local.region
 }
-
+#####new version#####
 terraform {
   required_version = ">= 1.0"
 
